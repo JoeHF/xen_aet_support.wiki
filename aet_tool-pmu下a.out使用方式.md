@@ -1,4 +1,4 @@
-&emsp;&emsp;a.out接受四个参数CMD_OP, arg1, arg2, arg3
+a.out接受四个参数CMD_OP, arg1, arg2, arg3
 
 ##第一个参数是CMD_OP
 
@@ -16,7 +16,7 @@
 
 &emsp;&emsp;arg1表示细分的AET操作，目前接受三个参数AET_CMD_OP，arg1，arg2
 
-&emsp;&emsp;AET_CMD_OP支持OPEN（开启或者关闭监控，默认是关闭）、SET_TRACK（设置两种监控方式，一是监控PTE，二是从L4开始监控（未实现），默认将是l1监控）
+&emsp;&emsp;AET_CMD_OP支持OPEN（开启或者关闭监控，默认是关闭）、SET_TRACK（设置两种监控方式，一是监控PTE，二是从L4开始监控（未实现），三是统计shadow page fault个数，默认将是l1监控）
 
 例：
 
