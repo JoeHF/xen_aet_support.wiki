@@ -4,5 +4,11 @@
 <tr><td><em>Event Mask Mnemonic</em></td><td><em>Event Num</em></td><td><em>Umask Value</em></td><td><em>Description</em></td></tr>
 <tr><td>MEM_UOPS_RETIRED.ALL_LOADS</td><td>D0H</td><td>81H</td><td>All retired load uops</td></tr>
 <tr><td>MEM_UOPS_RETIRED.ALL_LOADS</td><td>D0H</td><td>82H</td><td>All retired store uops</td></tr>
+<tr><td>DTLB_STORE_MISSES.MISS_CAUSES_A_WALK</td><td>49H</td><td>01H</td><td>Miss in all TLB levels causes an page walk of any page size (4K/2M/4M/1G).</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
