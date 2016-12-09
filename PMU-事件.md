@@ -5,8 +5,9 @@
 <tr><td>MEM_UOPS_RETIRED.ALL_LOADS</td><td>D0H</td><td>81H</td><td>All retired load uops</td></tr>
 <tr><td>MEM_UOPS_RETIRED.ALL_LOADS</td><td>D0H</td><td>82H</td><td>All retired store uops</td></tr>
 <tr><td>DTLB_STORE_MISSES.MISS_CAUSES_A_WALK</td><td>49H</td><td>01H</td><td>Miss in all TLB levels causes an page walk of any page size (4K/2M/4M/1G).</td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>DTLB_STORE_MISSES.WALK_COMPLETED</td><td>49H</td><td>02H</td><td>Miss in all TLB levels causes a page walk that completes of any page size (4K/2M/4M/1G).</td></tr>
+<tr><td>LONGEST_LAT_CACHE.MISS</td><td>2EH</td><td>41H</td><td>This event counts each cache miss condition for
+references to the last level cache.</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
