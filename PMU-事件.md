@@ -8,8 +8,9 @@
 <tr><td>DTLB_STORE_MISSES.WALK_COMPLETED</td><td>49H</td><td>02H</td><td>Miss in all TLB levels causes a page walk that completes of any page size (4K/2M/4M/1G).</td></tr>
 <tr><td>LONGEST_LAT_CACHE.MISS</td><td>2EH</td><td>41H</td><td>This event counts each cache miss condition for
 references to the last level cache.</td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>DTLB_LOAD_MISSES.ANY</td><td>08H</td><td>01H</td><td>Counts all load misses that cause a page walk.</td></tr>
+<tr><td>DTLB_LOAD_MISSES.WALK_COMPLETED</td><td>08H</td><td>02H</td><td>Counts number of completed page walks due to load
+miss in the STLB.</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
