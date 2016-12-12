@@ -12,5 +12,7 @@ references to the last level cache.</td></tr>
 <tr><td>DTLB_LOAD_MISSES.WALK_COMPLETED</td><td>08H</td><td>02H</td><td>Counts number of completed page walks due to load
 miss in the STLB.</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
