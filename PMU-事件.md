@@ -11,8 +11,8 @@ references to the last level cache.</td></tr>
 <tr><td>DTLB_LOAD_MISSES.ANY</td><td>08H</td><td>01H</td><td>Counts all load misses that cause a page walk.</td></tr>
 <tr><td>DTLB_LOAD_MISSES.WALK_COMPLETED</td><td>08H</td><td>02H</td><td>Counts number of completed page walks due to load
 miss in the STLB.</td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>MEM_UOPS_RETIRED.STLB_MISS_LOADS</td><td>D0H</td><td>11H</td><td>Retired load uops that miss the STLB.</td></tr>
+<tr><td>MEM_UOPS_RETIRED.STLB_MISS_STORES</td><td>D0H</td><td>12H</td><td>Retired store uops that miss the STLB.</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
