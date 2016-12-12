@@ -13,6 +13,8 @@ references to the last level cache.</td></tr>
 miss in the STLB.</td></tr>
 <tr><td>MEM_UOPS_RETIRED.STLB_MISS_LOADS</td><td>D0H</td><td>11H</td><td>Retired load uops that miss the STLB.</td></tr>
 <tr><td>MEM_UOPS_RETIRED.STLB_MISS_STORES</td><td>D0H</td><td>12H</td><td>Retired store uops that miss the STLB.</td></tr>
+<tr><td>TLB_FLUSH.DTLB_THREAD</td><td>BDH</td><td>01H</td><td>DTLB flush attempts of the thread-specific entries.</td></tr>
+<tr><td>TLB_FLUSH.STLB_ANY</td><td>BDH</td><td>20H</td><td>Count number of STLB flush attempts.</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
