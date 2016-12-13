@@ -18,3 +18,5 @@ miss in the STLB.</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
+
+&emsp;&emsp;验证了一下TLB_FLUSH.STLB_ANY读到的都是0，TLB_FLUSH.DTLB_THREAD这个数是符合预期的，我在每次置位之后均flush tlb，这个计数器多出来的值就是我置位的次数
